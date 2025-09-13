@@ -1,0 +1,14 @@
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\bin\Debug\net8.0\Es2InizioAnnoRecupero.exe
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\bin\Debug\net8.0\Es2InizioAnnoRecupero.deps.json
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\bin\Debug\net8.0\Es2InizioAnnoRecupero.runtimeconfig.json
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\bin\Debug\net8.0\Es2InizioAnnoRecupero.dll
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\bin\Debug\net8.0\Es2InizioAnnoRecupero.pdb
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.AssemblyInfoInputs.cache
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.AssemblyInfo.cs
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.csproj.CoreCompileInputs.cache
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.dll
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\refint\Es2InizioAnnoRecupero.dll
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.pdb
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\Es2InizioAnnoRecupero.genruntimeconfig.cache
+C:\Users\gvnnp\source\repos\Es2InizioAnnoRecupero\Es2InizioAnnoRecupero\obj\Debug\net8.0\ref\Es2InizioAnnoRecupero.dll
